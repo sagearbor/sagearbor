@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
 | digital-twin-synth | 2026-12-14 | JSON, Markdown | 2 | 0 | 1,131 |
-| ascent-pubmed-local-test | 2026-12-14 | CSV, HTML, JSON, JavaScript, Markdown, PHP, Python | 48 | 0 | 23,221 |
+| ascent-pubmed-local-test | 2026-12-14 | CSV, HTML, JSON, JavaScript, Markdown, PHP, Python | 48 | 0 | 23,231 |
 | cellGemma-muscleFat | 2026-12-14 | CSV, JSON, Markdown, Python, R | 477 | 2 | 85,049 |
 | CTs_DCRI | 2026-11-26 | CSS, CSV, HTML, JSON, JavaScript, Markdown, Python, Ruby, SQL | 1,010 | 0 | 320,261 |
 | contextflow-corpus | 2026-11-13 | HTML, JSON, Markdown | 744 | 0 | 173,665 |
@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 | dcri-game-easterEgg | 2026-11-10 | HTML, JSON, JavaScript | 18 | 0 | 6,965 |
 | mindshift-emotion-private | 2026-11-07 | JSON, Markdown | 3,987 | 0 | 530,685 |
 | musicVideos | 2026-11-02 | HTML, JSON, JavaScript, Markdown | 54 | 0 | 9,052 |
-| mvp_landing_page | 2026-10-28 | CSS, FastAPI, JavaScript, Markdown, Python, YAML | 45 | 172 | 5,719 |
+| mvp_landing_page | 2026-10-28 | CSS, FastAPI, JavaScript, Markdown, Python, YAML | 51 | 197 | 6,363 |
 | texasHoldemGTO | 2026-10-27 | Bourne Shell, C++, C/C++ Header, Dart, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Snakemake, Swift, XML | 291 | 16 | 54,872 |
 | futures-brain | 2026-10-21 | HTML, JSON, JavaScript, Markdown, YAML | 260 | 0 | 17,958 |
 | irb-agent | 2026-10-15 | CSS, FastAPI, HTML, JSON, JavaScript, Markdown, Python, SQL, TOML, YAML | 511 | 2,734 | 118,430 |
@@ -100,7 +100,7 @@ Here are some ideas to get you started:
 | RWE-planner | 2025-09-10 | Bourne Shell, CSS, JSON, JavaScript, Markdown, Python, YAML, make | 43 | 43 | 3,257 |
 | protocol-assistant | 2025-09-10 | Markdown | 2 | 0 | 307 |
 | dcri-gpt | 2025-09-09 | CSS, INI, JSON, JavaScript, Markdown, Python, TypeScript, YAML | 111 | 166 | 15,504 |
-| Create-mockData-from-real-file | 2025-09-06 | Bourne Shell, CSS, CSV, Dockerfile, FastAPI, HCL, HTML, JSON, JavaScript, Markdown, Python, YAML | 183 | 907 | 101,018 |
+| Create-mockData-from-real-file | 2025-09-06 | Bourne Shell, CSS, CSV, Dockerfile, FastAPI, HCL, HTML, JSON, JavaScript, Markdown, Python, YAML | 187 | 918 | 101,249 |
 | dcriCTdash | 2025-09-02 | Markdown, PowerShell, Python, TOML, YAML | 152 | 68 | 33,295 |
 | data-analyzer | 2025-08-21 | Bourne Shell, Dockerfile, JSON, Markdown, Python, Streamlit, YAML | 287 | 1,495 | 83,613 |
 | csvChecker | 2025-08-19 | JSON, Markdown, Python, Streamlit, YAML | 25 | 68 | 3,227 |
