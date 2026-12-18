@@ -22,7 +22,8 @@ Here are some ideas to get you started:
 
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
-| digital-twin-synth | 2026-12-14 | JSON, Markdown | 2 | 0 | 1,131 |
+| anthropic-amd-taalas-etched-silicon-proposal | 2026-12-17 |  | 1 | 0 | 43 |
+| digital-twin-synth | 2026-12-14 | Bourne Shell, CSS, CSV, FastAPI, HTML, JSON, JavaScript, Lean, Markdown, Python, YAML | 819 | 1,274 | 280,467 |
 | ascent-pubmed-local-test | 2026-12-14 | CSV, HTML, JSON, JavaScript, Markdown, PHP, Python | 48 | 0 | 23,231 |
 | cellGemma-muscleFat | 2026-12-14 | CSV, JSON, Markdown, Python, R | 477 | 2 | 85,049 |
 | CTs_DCRI | 2026-11-26 | CSS, CSV, HTML, JSON, JavaScript, Markdown, Python, Ruby, SQL | 1,010 | 0 | 320,261 |
@@ -121,6 +122,5 @@ Here are some ideas to get you started:
 | clinical-trial-pvalue-explorer | 2025-05-22 | FastAPI, JSON, Markdown, Python, Streamlit, YAML | 58 | 242 | 11,600 |
 | word-doc-chatbot | 2025-05-21 | Bourne Shell, Dockerfile, FastAPI, JSON, Markdown, Python, Svelte, TypeScript, YAML | 231 | 202 | 50,346 |
 | healthU_BMI_test01 | 2025-05-21 | Streamlit | 2 | 0 | 32 |
-| medicalQandA | 2023-11-16 | JSON, Next.js, React, TypeScript, YAML | 18 | 0 | 2,534 |
 
 <!-- LOC_END -->
