@@ -22,6 +22,7 @@ Here are some ideas to get you started:
 
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
+| remoteArborHome | 2026-12-21 | Arduino Sketch, Bourne Shell, C, C++, C/C++ Header, DOS Batch, Gradle, HTML, Kotlin, Markdown, Python, XML | 124 | 48 | 10,597 |
 | anthropic-amd-taalas-etched-silicon-proposal | 2026-12-17 |  | 1 | 0 | 43 |
 | digital-twin-synth | 2026-12-14 | Bourne Shell, CSS, CSV, FastAPI, HTML, JSON, JavaScript, Lean, Markdown, Python, YAML | 819 | 1,274 | 280,467 |
 | ascent-pubmed-local-test | 2026-12-14 | CSV, HTML, JSON, JavaScript, Markdown, PHP, Python | 48 | 0 | 23,231 |
@@ -48,7 +49,7 @@ Here are some ideas to get you started:
 | sage_gen_testing | 2026-07-29 | Markdown | 4 | 0 | 90 |
 | dcri-skills-internal | 2026-07-28 |  | 5 | 0 | 44 |
 | research-agent-skills | 2026-07-28 | Bourne Again Shell, Bourne Shell, HTML, JSON, Markdown, Python, YAML | 72 | 0 | 9,737 |
-| movieScript_firstAI | 2026-07-22 | JSON, Markdown | 36 | 0 | 1,435 |
+| movieScript_firstAI | 2026-07-22 | JSON, Markdown | 37 | 0 | 1,463 |
 | career-compass-starter | 2026-07-20 |  | 2 | 0 | 35 |
 | career-compass | 2026-07-20 | Markdown, Python | 15 | 0 | 674 |
 | cv-improve-skills | 2026-07-01 | HTML, Markdown, Python | 27 | 0 | 1,811 |
@@ -90,7 +91,7 @@ Here are some ideas to get you started:
 | env-banner-node | 2025-10-16 | HTML, JavaScript, Markdown | 7 | 0 | 785 |
 | env-banner-python | 2025-10-16 | Django, FastAPI, Flask, HTML, Markdown, Python | 22 | 0 | 2,114 |
 | context-aware-ai-training | 2025-10-14 | Bourne Shell, DOS Batch, Markdown, Python | 27 | 20 | 4,425 |
-| mindshift | 2025-10-06 | Bourne Shell, CSS, CSV, DOS Batch, FastAPI, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Swift, TOML, TypeScript, XML, YAML | 1,707 | 3,439 | 381,262 |
+| mindshift | 2025-10-06 | Bourne Shell, CSS, CSV, DOS Batch, FastAPI, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Swift, TOML, TypeScript, XML, YAML | 1,806 | 3,613 | 393,683 |
 | test-llm-apis | 2025-09-29 | Bourne Shell, HTML, JSON, JavaScript, Markdown, YAML | 43 | 0 | 14,061 |
 | api-tests-dcri | 2025-09-23 | Markdown, Python | 9 | 4 | 1,281 |
 | ghCreate-mockData-from-real-file | 2025-09-22 | Bourne Shell, CSS, Dockerfile, FastAPI, HCL, HTML, JSON, JavaScript, Markdown, Python, YAML | 57 | 61 | 10,405 |
@@ -121,6 +122,5 @@ Here are some ideas to get you started:
 | whipCongress | 2025-05-23 | FastAPI, JSON, Markdown, PowerShell, Python, Streamlit | 704 | 21 | 161,308 |
 | clinical-trial-pvalue-explorer | 2025-05-22 | FastAPI, JSON, Markdown, Python, Streamlit, YAML | 58 | 242 | 11,600 |
 | word-doc-chatbot | 2025-05-21 | Bourne Shell, Dockerfile, FastAPI, JSON, Markdown, Python, Svelte, TypeScript, YAML | 231 | 202 | 50,346 |
-| healthU_BMI_test01 | 2025-05-21 | Streamlit | 2 | 0 | 32 |
 
 <!-- LOC_END -->
