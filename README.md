@@ -22,6 +22,7 @@ Here are some ideas to get you started:
 
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
+| mindshift-nudge-data | 2026-12-22 | HTML, JSON, Markdown | 1,588 | 0 | 352,106 |
 | remoteArborHome | 2026-12-21 | Arduino Sketch, Bourne Shell, C, C++, C/C++ Header, DOS Batch, Gradle, HTML, Kotlin, Markdown, Python, XML | 124 | 48 | 10,597 |
 | anthropic-amd-taalas-etched-silicon-proposal | 2026-12-17 |  | 1 | 0 | 43 |
 | digital-twin-synth | 2026-12-14 | Bourne Shell, CSS, CSV, FastAPI, HTML, JSON, JavaScript, Lean, Markdown, Python, YAML | 819 | 1,274 | 280,467 |
@@ -118,7 +119,6 @@ Here are some ideas to get you started:
 | oralhistory_timeline | 2025-07-11 | Bourne Shell, Dart, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Snakemake, Swift, TypeScript, XML, YAML | 905 | 0 | 217,745 |
 | dcri-mcp-tools | 2025-07-08 | Bourne Shell, Flask, HTML, JSON, Markdown, Python, YAML | 234 | 808 | 51,205 |
 | clinicalTrials_s2f | 2025-06-12 | FastAPI, JSON, Markdown, Python, Streamlit, YAML | 59 | 175 | 7,487 |
-| archiveProcessingAgent | 2025-05-29 | HTML, Markdown, Python | 77 | 113 | 5,081 |
 | whipCongress | 2025-05-23 | FastAPI, JSON, Markdown, PowerShell, Python, Streamlit | 704 | 21 | 161,308 |
 | clinical-trial-pvalue-explorer | 2025-05-22 | FastAPI, JSON, Markdown, Python, Streamlit, YAML | 58 | 242 | 11,600 |
 | word-doc-chatbot | 2025-05-21 | Bourne Shell, Dockerfile, FastAPI, JSON, Markdown, Python, Svelte, TypeScript, YAML | 231 | 202 | 50,346 |
