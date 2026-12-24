@@ -22,6 +22,7 @@ Here are some ideas to get you started:
 
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
+| verdict2 | 2026-12-23 | JSON, Markdown, Python | 478 | 44 | 134,366 |
 | mindshift-nudge-data | 2026-12-22 | HTML, JSON, Markdown | 1,588 | 0 | 352,106 |
 | remoteArborHome | 2026-12-21 | Arduino Sketch, Bourne Shell, C, C++, C/C++ Header, DOS Batch, Gradle, HTML, Kotlin, Markdown, Python, XML | 124 | 48 | 10,597 |
 | anthropic-amd-taalas-etched-silicon-proposal | 2026-12-17 |  | 1 | 0 | 43 |
@@ -68,7 +69,7 @@ Here are some ideas to get you started:
 | sage-agent-tempo | 2026-03-25 | JSON, Markdown, TypeScript, YAML | 49 | 0 | 10,008 |
 | music-CYOA | 2026-03-23 | Dart, Gradle, JSON, Markdown, Python, XML, YAML | 138 | 601 | 19,057 |
 | coord-transition | 2026-03-11 | HTML | 5 | 0 | 341 |
-| eoe | 2026-03-10 | Bourne Shell, FastAPI, HTML, Markdown, Python, TeX, XML, YAML | 153 | 497 | 20,240 |
+| eoe | 2026-03-10 | Bourne Shell, FastAPI, HTML, Markdown, Python, TeX, XML, YAML | 159 | 515 | 20,616 |
 | tapple | 2026-03-08 | HTML | 1 | 0 | 310 |
 | neighborhood-poker | 2026-03-04 | HTML, Markdown, Python | 12 | 0 | 3,253 |
 | 47doors | 2026-02-26 | Bourne Shell, CSS, HTML, JSON, JavaScript, Markdown, Python, TOML, TypeScript, YAML | 211 | 296 | 43,800 |
@@ -115,7 +116,6 @@ Here are some ideas to get you started:
 | multiAgent_AgileTeam_Start | 2025-08-02 | Markdown, Python | 21 | 3 | 1,635 |
 | PIrate_research | 2025-07-24 | Bourne Shell, FastAPI, HTML, JSON, Markdown, PowerShell, Python, TOML, YAML | 225 | 424 | 61,535 |
 | worktime_bot_survey | 2025-07-19 | Flask, HTML, JSON, Markdown, Python, YAML | 58 | 28 | 3,792 |
-| workweek_survey | 2025-07-19 | FastAPI, HTML, Python, YAML | 25 | 15 | 828 |
 | oralhistory_timeline | 2025-07-11 | Bourne Shell, Dart, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Snakemake, Swift, TypeScript, XML, YAML | 905 | 0 | 217,745 |
 | dcri-mcp-tools | 2025-07-08 | Bourne Shell, Flask, HTML, JSON, Markdown, Python, YAML | 234 | 808 | 51,205 |
 | clinicalTrials_s2f | 2025-06-12 | FastAPI, JSON, Markdown, Python, Streamlit, YAML | 59 | 175 | 7,487 |
