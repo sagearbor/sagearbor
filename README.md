@@ -22,7 +22,8 @@ Here are some ideas to get you started:
 
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
-| verdict2 | 2026-12-23 | JSON, Markdown, Python | 478 | 44 | 134,366 |
+| dcri-ops | 2026-12-24 | Bourne Shell, HTML, Markdown | 13 | 0 | 1,463 |
+| verdict2 | 2026-12-23 | CSS, JSON, JavaScript, Markdown, Python | 922 | 149 | 277,593 |
 | mindshift-nudge-data | 2026-12-22 | HTML, JSON, Markdown | 1,588 | 0 | 352,106 |
 | remoteArborHome | 2026-12-21 | Arduino Sketch, Bourne Shell, C, C++, C/C++ Header, DOS Batch, Gradle, HTML, Kotlin, Markdown, Python, XML | 124 | 48 | 10,597 |
 | anthropic-amd-taalas-etched-silicon-proposal | 2026-12-17 |  | 1 | 0 | 43 |
@@ -36,7 +37,7 @@ Here are some ideas to get you started:
 | dcri-game-easterEgg | 2026-11-10 | HTML, JSON, JavaScript | 18 | 0 | 6,965 |
 | mindshift-emotion-private | 2026-11-07 | JSON, Markdown | 3,987 | 0 | 530,685 |
 | musicVideos | 2026-11-02 | HTML, JSON, JavaScript, Markdown | 54 | 0 | 9,052 |
-| mvp_landing_page | 2026-10-28 | CSS, FastAPI, JavaScript, Markdown, Python, YAML | 51 | 197 | 6,363 |
+| mvp_landing_page | 2026-10-28 | CSS, FastAPI, JavaScript, Markdown, Python, YAML | 55 | 227 | 6,782 |
 | texasHoldemGTO | 2026-10-27 | Bourne Shell, C++, C/C++ Header, DOS Batch, Dart, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Ruby, Snakemake, Swift, XML, YAML | 405 | 16 | 72,172 |
 | futures-brain | 2026-10-21 | HTML, JSON, JavaScript, Markdown, YAML | 260 | 0 | 17,958 |
 | irb-agent | 2026-10-15 | CSS, FastAPI, HTML, JSON, JavaScript, Markdown, Python, SQL, TOML, YAML | 511 | 2,734 | 118,430 |
@@ -69,7 +70,7 @@ Here are some ideas to get you started:
 | sage-agent-tempo | 2026-03-25 | JSON, Markdown, TypeScript, YAML | 49 | 0 | 10,008 |
 | music-CYOA | 2026-03-23 | Dart, Gradle, JSON, Markdown, Python, XML, YAML | 138 | 601 | 19,057 |
 | coord-transition | 2026-03-11 | HTML | 5 | 0 | 341 |
-| eoe | 2026-03-10 | Bourne Shell, FastAPI, HTML, Markdown, Python, TeX, XML, YAML | 159 | 515 | 20,616 |
+| eoe | 2026-03-10 | Bourne Shell, FastAPI, HTML, Markdown, Python, TeX, XML, YAML | 175 | 565 | 22,721 |
 | tapple | 2026-03-08 | HTML | 1 | 0 | 310 |
 | neighborhood-poker | 2026-03-04 | HTML, Markdown, Python | 12 | 0 | 3,253 |
 | 47doors | 2026-02-26 | Bourne Shell, CSS, HTML, JSON, JavaScript, Markdown, Python, TOML, TypeScript, YAML | 211 | 296 | 43,800 |
@@ -93,7 +94,7 @@ Here are some ideas to get you started:
 | env-banner-node | 2025-10-16 | HTML, JavaScript, Markdown | 7 | 0 | 785 |
 | env-banner-python | 2025-10-16 | Django, FastAPI, Flask, HTML, Markdown, Python | 22 | 0 | 2,114 |
 | context-aware-ai-training | 2025-10-14 | Bourne Shell, DOS Batch, Markdown, Python | 27 | 20 | 4,425 |
-| mindshift | 2025-10-06 | Bourne Shell, CSS, CSV, DOS Batch, FastAPI, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Swift, TOML, TypeScript, XML, YAML | 1,806 | 3,613 | 393,683 |
+| mindshift | 2025-10-06 | Bourne Shell, CSS, CSV, DOS Batch, FastAPI, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Swift, TOML, TypeScript, XML, YAML | 1,807 | 3,618 | 393,776 |
 | test-llm-apis | 2025-09-29 | Bourne Shell, HTML, JSON, JavaScript, Markdown, YAML | 43 | 0 | 14,061 |
 | api-tests-dcri | 2025-09-23 | Markdown, Python | 9 | 4 | 1,281 |
 | ghCreate-mockData-from-real-file | 2025-09-22 | Bourne Shell, CSS, Dockerfile, FastAPI, HCL, HTML, JSON, JavaScript, Markdown, Python, YAML | 57 | 61 | 10,405 |
@@ -115,7 +116,6 @@ Here are some ideas to get you started:
 | Medschool_ArborTester | 2025-08-03 | INI, JSON, JavaScript, Markdown, Python, YAML | 60 | 26 | 9,785 |
 | multiAgent_AgileTeam_Start | 2025-08-02 | Markdown, Python | 21 | 3 | 1,635 |
 | PIrate_research | 2025-07-24 | Bourne Shell, FastAPI, HTML, JSON, Markdown, PowerShell, Python, TOML, YAML | 225 | 424 | 61,535 |
-| worktime_bot_survey | 2025-07-19 | Flask, HTML, JSON, Markdown, Python, YAML | 58 | 28 | 3,792 |
 | oralhistory_timeline | 2025-07-11 | Bourne Shell, Dart, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Snakemake, Swift, TypeScript, XML, YAML | 905 | 0 | 217,745 |
 | dcri-mcp-tools | 2025-07-08 | Bourne Shell, Flask, HTML, JSON, Markdown, Python, YAML | 234 | 808 | 51,205 |
 | clinicalTrials_s2f | 2025-06-12 | FastAPI, JSON, Markdown, Python, Streamlit, YAML | 59 | 175 | 7,487 |
