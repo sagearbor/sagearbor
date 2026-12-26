@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 | Repo | Created | Stack | Files | Tests | LOC |
 |:---|:---|:---|---:|---:|---:|
 | dcri-ops | 2026-12-24 | Bourne Shell, HTML, Markdown | 13 | 0 | 1,463 |
-| verdict2 | 2026-12-23 | CSS, JSON, JavaScript, Markdown, Python | 922 | 149 | 277,593 |
+| verdict2 | 2026-12-23 | CSS, JSON, JavaScript, Markdown, Python | 939 | 152 | 278,509 |
 | mindshift-nudge-data | 2026-12-22 | HTML, JSON, Markdown | 1,588 | 0 | 352,106 |
 | remoteArborHome | 2026-12-21 | Arduino Sketch, Bourne Shell, C, C++, C/C++ Header, DOS Batch, Gradle, HTML, Kotlin, Markdown, Python, XML | 124 | 48 | 10,597 |
 | anthropic-amd-taalas-etched-silicon-proposal | 2026-12-17 |  | 1 | 0 | 43 |
@@ -60,17 +60,17 @@ Here are some ideas to get you started:
 | dcri-ct-graph | 2026-06-07 | CSS, FastAPI, HTML, JavaScript, Markdown, Python, YAML | 26 | 24 | 1,940 |
 | dcri-a2a-core | 2026-06-07 | HTML, Markdown, Python | 27 | 53 | 6,520 |
 | dcri-platform-status | 2026-06-07 | HTML, JSON, Markdown, Python | 6 | 0 | 705 |
-| personhood | 2026-05-25 | Bourne Shell, CSS, Go, JSON, JavaScript, Markdown, Python, TOML, TypeScript, YAML | 437 | 0 | 64,981 |
+| personhood | 2026-05-25 | Bourne Shell, CSS, Go, JSON, JavaScript, Markdown, Python, TOML, TypeScript, YAML | 440 | 0 | 66,214 |
 | sagearbor.github.io | 2026-05-17 | HTML | 6 | 0 | 546 |
 | FitRival | 2026-05-02 | Bourne Shell, Dart, Gradle, HTML, JSON, JavaScript, Markdown, Python, Snakemake, XML, YAML | 290 | 0 | 45,692 |
 | faculty-adequacy | 2026-04-20 | Bourne Shell, CSV, HTML, JSON, Markdown, Python, SVG, TOML, YAML, make | 678 | 3,421 | 163,267 |
-| openline | 2026-04-13 | Bourne Shell, Circom, DOS Batch, Dockerfile, Go, Gradle, JSON, JavaScript, Kotlin, Markdown, Protocol Buffers, Python, Rust, Solidity, Swift, TOML, TypeScript, XML, YAML | 1,287 | 0 | 250,053 |
+| openline | 2026-04-13 | Bourne Shell, Circom, DOS Batch, Dockerfile, Go, Gradle, JSON, JavaScript, Kotlin, Markdown, Protocol Buffers, Python, Rust, Solidity, Swift, TOML, TypeScript, XML, YAML | 1,332 | 0 | 256,808 |
 | irb_agent_dcri | 2026-04-07 | Bourne Shell, CSS, CSV, FastAPI, HTML, JSON, JavaScript, Markdown, Python, SQL, SVG, TOML, YAML, diff | 668 | 2,809 | 144,753 |
 | aact-reverse-engineering | 2026-03-25 | CSS, Dockerfile, JSON, Markdown, Python, TypeScript, YAML | 126 | 338 | 36,258 |
 | sage-agent-tempo | 2026-03-25 | JSON, Markdown, TypeScript, YAML | 49 | 0 | 10,008 |
 | music-CYOA | 2026-03-23 | Dart, Gradle, JSON, Markdown, Python, XML, YAML | 138 | 601 | 19,057 |
 | coord-transition | 2026-03-11 | HTML | 5 | 0 | 341 |
-| eoe | 2026-03-10 | Bourne Shell, FastAPI, HTML, Markdown, Python, TeX, XML, YAML | 175 | 565 | 22,721 |
+| eoe | 2026-03-10 | Bourne Shell, FastAPI, HTML, Markdown, Python, TeX, XML, YAML | 175 | 565 | 22,727 |
 | tapple | 2026-03-08 | HTML | 1 | 0 | 310 |
 | neighborhood-poker | 2026-03-04 | HTML, Markdown, Python | 12 | 0 | 3,253 |
 | 47doors | 2026-02-26 | Bourne Shell, CSS, HTML, JSON, JavaScript, Markdown, Python, TOML, TypeScript, YAML | 211 | 296 | 43,800 |
@@ -94,7 +94,7 @@ Here are some ideas to get you started:
 | env-banner-node | 2025-10-16 | HTML, JavaScript, Markdown | 7 | 0 | 785 |
 | env-banner-python | 2025-10-16 | Django, FastAPI, Flask, HTML, Markdown, Python | 22 | 0 | 2,114 |
 | context-aware-ai-training | 2025-10-14 | Bourne Shell, DOS Batch, Markdown, Python | 27 | 20 | 4,425 |
-| mindshift | 2025-10-06 | Bourne Shell, CSS, CSV, DOS Batch, FastAPI, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Swift, TOML, TypeScript, XML, YAML | 1,807 | 3,618 | 393,776 |
+| mindshift | 2025-10-06 | Bourne Shell, CSS, CSV, DOS Batch, FastAPI, Gradle, HTML, JSON, JavaScript, Kotlin, Markdown, Python, Swift, TOML, TypeScript, XML, YAML | 1,828 | 3,803 | 400,277 |
 | test-llm-apis | 2025-09-29 | Bourne Shell, HTML, JSON, JavaScript, Markdown, YAML | 43 | 0 | 14,061 |
 | api-tests-dcri | 2025-09-23 | Markdown, Python | 9 | 4 | 1,281 |
 | ghCreate-mockData-from-real-file | 2025-09-22 | Bourne Shell, CSS, Dockerfile, FastAPI, HCL, HTML, JSON, JavaScript, Markdown, Python, YAML | 57 | 61 | 10,405 |
